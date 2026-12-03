@@ -38,7 +38,6 @@ Gateways built for model traffic: one API in front of many providers, with routi
 - [New API](https://github.com/QuantumNous/new-api) - Self-hosted gateway with a web console that exposes OpenAI-, Claude-, and Gemini-compatible APIs over many upstream providers and manages routing, access, usage, and cost per team (`AGPL-3.0`, `Go`).
 - [Otari](https://github.com/mozilla-ai/otari) - OpenAI-compatible gateway from Mozilla.ai that routes one endpoint to 40+ providers, issues virtual keys, enforces budgets, and tracks usage (`Apache-2.0`, `Python`).
 - [Plano](https://github.com/katanemo/plano) - Out-of-process proxy and data plane for agentic apps that handles LLM routing with its own routing model, agent orchestration, guardrails, and tracing (`Apache-2.0`, `Rust`).
-- [Portkey AI Gateway](https://github.com/Portkey-AI/gateway) - Gateway that routes to 1,600+ models through one API with retries, fallbacks, load balancing, conditional routing, and guardrails, with an MCP gateway in Portkey's hosted platform (`MIT`, `TypeScript`).
 - [Selan](https://selan.ai/how-it-works) - Hosted gateway for Claude Code, Codex and Claude Desktop that routes requests to a company's own subscriptions and API keys, with spend caps and request logs per person (`Proprietary`).
 - [Teapot Router](https://teapotrouter.com) - Hosted gateway for coding agents that speaks the Anthropic and OpenAI protocols on one key, with per-request cost, token, and duration records, retries across multiple upstream channels, and prepaid credit that never expires (`Proprietary`).
 - [Traceloop Hub](https://github.com/traceloop/hub) - LLM gateway that exposes an OpenAI-compatible API over OpenAI, Anthropic, Azure OpenAI, Vertex AI, and Bedrock and records every call as OpenTelemetry traces (`Apache-2.0`, `Rust`).
@@ -47,7 +46,7 @@ Gateways built for model traffic: one API in front of many providers, with routi
 
 ## MCP Gateways
 
-Gateways that put many MCP servers behind one endpoint and add authentication, tool filtering, and audit logs. agentgateway, Bifrost, Kong Gateway, LiteLLM, and Portkey AI Gateway, listed in other sections, also handle MCP traffic.
+Gateways that put many MCP servers behind one endpoint and add authentication, tool filtering, and audit logs. agentgateway, Bifrost, Kong Gateway, and LiteLLM, listed in other sections, also handle MCP traffic.
 
 - [Archestra](https://github.com/archestra-ai/archestra) - Platform with an MCP gateway using OAuth and on-behalf-of authentication, an LLM gateway, an A2A gateway, an MCP registry, SSO, RBAC, and guardrails (`AGPL-3.0`, `TypeScript`).
 - [ContextForge](https://github.com/IBM/mcp-context-forge) - IBM registry and proxy that federates MCP servers, A2A agents, and REST or gRPC APIs into one endpoint with central governance, discovery, and observability (`Apache-2.0`, `Python`).
@@ -85,7 +84,7 @@ General-purpose API gateways and API management platforms that added LLM, MCP, o
 - [Gravitee](https://documentation.gravitee.io/apim/ai-agent-management#agent-gateway) - API management platform whose AI Agent Management pack, part of the Enterprise Edition, adds LLM proxies, MCP proxies, A2A proxies, and an agent catalog (`Proprietary`).
 - [Higress](https://github.com/higress-group/higress) - CNCF sandbox API gateway built on Istio and Envoy, with WebAssembly plugins for proxying many model providers and hosting MCP servers (`Apache-2.0`, `Go`).
 - [Kong Gateway](https://developer.konghq.com/ai-gateway/#three-traffic-types-unified-control) - API gateway whose AI Gateway plugins proxy LLM traffic and govern MCP and A2A traffic, with some plugins, such as AI Proxy Advanced, limited to Kong's AI Gateway Enterprise offering (`Apache-2.0`, `Lua`).
-- [KrakenD AI Gateway](https://www.krakend.io/docs/enterprise/ai-gateway/#:~:text=AI%20Gateway%20capabilities%20extend%20your%20existing%20API%20infrastructure) - Enterprise Edition features for routing LLM traffic, with prompt guards, AI budget control, semantic caching, monitoring, and an MCP gateway (`Proprietary`).
+- [KrakenD AI Gateway](https://www.krakend.io/docs/enterprise/ai-gateway/#ai-gateway-capabilities) - Enterprise Edition features for routing LLM traffic, with prompt guards, AI budget control, semantic caching, monitoring, and an MCP gateway (`Proprietary`).
 - [MuleSoft Agent Fabric](https://www.mulesoft.com/platform/agent-governance) - Salesforce MuleSoft product that applies one set of policies to agents, MCP servers, and models without rebuilding or instrumenting them (`Proprietary`).
 - [Traefik Hub AI Gateway](https://doc.traefik.io/traefik-hub/ai-gateway/overview#how-it-works) - Control layer on top of the Traefik Hub API Gateway that adds middlewares for chat completion and other LLM traffic, alongside a separate MCP gateway (`Proprietary`).
 - [Tyk](https://tyk.io/docs/ai-management/overview#ai-management-capabilities) - API gateway with an MCP gateway for governing agent access to MCP servers, including servers generated from REST APIs, plus Tyk AI Studio for LLM access management (`MPL-2.0`, `Go`).
